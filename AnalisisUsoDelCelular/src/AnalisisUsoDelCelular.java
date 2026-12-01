@@ -25,6 +25,31 @@ public class AnalisisUsoDelCelular {
             tiempoT = tcl.nextDouble();
             System.out.println("Tiempo usado en actividades academicas: ");
             tiempoAc = tcl.nextDouble();
+            if (tiempoT < 0 || tiempoAc < 0){
+                System.out.println("Los tiempos ingresados no deben ser "
+                        + "negativos, por favor intente denuevo");
+            } else if (tiempoT > 24){
+                System.out.println("El tiempo total de uso no debe ser mayor a"
+                        + "24 horas, por favor intente denuevo");
+            } else if (tiempoAc > tiempoT){
+                System.out.println("El tiempo usado en actividades academicas "
+                        + "no debe ser mayor al tiempo total, por favor "
+                        + "intente denuevo");
+            } else {
+                tiempoRe = tiempoT - tiempoAc;
+                totalSemana = totalSemana + tiempoT;
+                totalAc = totalAc + tiempoAc;
+                totalRe = totalRe + tiempoRe;
+                if (tiempoRe <= metaD){
+                    System.out.println("Tu uso recreativo esta dentro del "
+                            + "limite establecido");
+                }else {
+                    System.out.println("Tu uso recreativo supera el limite "
+                            + "establecido");
+                    diasSuperados = diasSuperados + 1;
+                }
+                DIA = DIA + 1;
+            }
         }
     }
 }
