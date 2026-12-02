@@ -19,7 +19,7 @@ public class AnalisisUsoDelCelular {
                     + " favor intente de nuevo");
             metaD = tcl.nextDouble();
         }
-        while (DIA < 7){
+        while (DIA <= 7){
             System.out.printf("Dia %d\n", DIA);
             System.out.println("Tiempo total de uso: ");
             tiempoT = tcl.nextDouble();
@@ -27,14 +27,14 @@ public class AnalisisUsoDelCelular {
             tiempoAc = tcl.nextDouble();
             if (tiempoT < 0 || tiempoAc < 0){
                 System.out.println("Los tiempos ingresados no deben ser "
-                        + "negativos, por favor intente denuevo");
+                        + "negativos, por favor intente de nuevo");
             } else if (tiempoT > 24){
                 System.out.println("El tiempo total de uso no debe ser mayor a"
-                        + "24 horas, por favor intente denuevo");
+                        + " 24 horas, por favor intente de nuevo");
             } else if (tiempoAc > tiempoT){
                 System.out.println("El tiempo usado en actividades academicas "
                         + "no debe ser mayor al tiempo total, por favor "
-                        + "intente denuevo");
+                        + "intente de nuevo");
             } else {
                 tiempoRe = tiempoT - tiempoAc;
                 totalSemana = totalSemana + tiempoT;
@@ -48,8 +48,33 @@ public class AnalisisUsoDelCelular {
                             + "establecido");
                     diasSuperados = diasSuperados + 1;
                 }
-                DIA = DIA + 1;
+                DIA ++;
             }
+        }
+        prom= totalSemana/7;
+        if (totalSemana > 0){
+            porcentajeAc= totalAc/totalSemana * 100;
+            porcentajeRe= totalRe/totalSemana * 100;
+        }
+        System.out.println("\n===== RESULTADOS DE LA SEMANA =====");
+        System.out.printf("1. Tiempo total de uso: %.2f horas\n",totalSemana);
+        System.out.printf("2. Tiempo academico acumulado: %.2f horas\n",totalAc);
+        System.out.printf("3. Tiempo recreativo acumulado: %.2f "
+                + "horas\n",totalRe);
+        System.out.printf("4. Promedio diario de uso: %.2f horas\n",prom);
+        System.out.printf("5. Dias que supero la meta recreativa: %d dia\n"
+                ,diasSuperados);
+        System.out.printf("6. Porcentaje Academico: %.2f%% | Porcentaje "
+                + "recreativo: %.2f%%\n",porcentajeAc,porcentajeRe);
+        if (diasSuperados==0) {
+            System.out.println("7. Valoracion general: Excelente, cumpliste "
+                    + "tu meta todos los dias");
+        }else if (diasSuperados <=3){
+            System.out.println("7. Valoracion general: Aceptable, superaste "
+                    + "la meta diaria algunos dias");
+        }else{
+            System.out.println("7. Valoracion general: Debes mejorar, superaste"
+                    + " la meta la mayoria de los dias");
         }
     }
 }
