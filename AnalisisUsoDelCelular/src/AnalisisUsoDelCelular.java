@@ -78,3 +78,6 @@ public class AnalisisUsoDelCelular {
         }
     }
 }
+/**EVIDENCIA DEL RUN
+ * 
+ */
