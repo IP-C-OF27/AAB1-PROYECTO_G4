@@ -79,5 +79,68 @@ public class AnalisisUsoDelCelular {
     }
 }
 /**EVIDENCIA DEL RUN
- * 
+ * run-single:
+Por favor ingresar su nombre: Ana
+Bienvenido/a Ana, hoy analizaremos tu tiempo en el dispositivo celular durante 
+* 7 dias
+Ingresar tu meta diaria expresada en horas de tu uso recreativo: 4
+Dia 1
+Tiempo total de uso: 
+5
+Tiempo usado en actividades academicas: 
+8
+El tiempo usado en actividades academicas no debe ser mayor al tiempo total, 
+* por favor intente de nuevo
+Dia 1
+Tiempo total de uso: 
+9
+Tiempo usado en actividades academicas: 
+5
+Tu uso recreativo esta dentro del limite establecido
+Dia 2
+Tiempo total de uso: 
+8
+Tiempo usado en actividades academicas: 
+4
+Tu uso recreativo esta dentro del limite establecido
+Dia 3
+Tiempo total de uso: 
+9
+Tiempo usado en actividades academicas: 
+4
+Tu uso recreativo supera el limite establecido
+Dia 4
+Tiempo total de uso: 
+7
+Tiempo usado en actividades academicas: 
+4
+Tu uso recreativo esta dentro del limite establecido
+Dia 5
+Tiempo total de uso: 
+10
+Tiempo usado en actividades academicas: 
+5
+Tu uso recreativo supera el limite establecido
+Dia 6
+Tiempo total de uso: 
+7
+Tiempo usado en actividades academicas: 
+5
+Tu uso recreativo esta dentro del limite establecido
+Dia 7
+Tiempo total de uso: 
+7
+Tiempo usado en actividades academicas: 
+4
+Tu uso recreativo esta dentro del limite establecido
+
+===== RESULTADOS DE LA SEMANA =====
+1. Tiempo total de uso: 57,00 horas
+2. Tiempo academico acumulado: 31,00 horas
+3. Tiempo recreativo acumulado: 26,00 horas
+4. Promedio diario de uso: 8,14 horas
+5. Dias que supero la meta recreativa: 2 dia
+6. Porcentaje Academico: 54,39% | Porcentaje recreativo: 45,61%
+7. Valoracion general: Aceptable, superaste la meta diaria algunos dias
+BUILD SUCCESSFUL (total time: 1 minute 7 seconds)
  */
